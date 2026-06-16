@@ -1,0 +1,14 @@
+# OS files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Large / binary files — store externally and link instead
+*.tif
+*.tiff
+*.mp4
+*.mov
+
+# Sensitive
+.env
+credentials.*
